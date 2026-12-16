@@ -1,4 +1,4 @@
-# Hi guys, I'm Nurezee ! 👋
+# Hi guys, I'm Nrezee ! 👋
 
 ## Welcome to my GitHub.
 
